@@ -312,11 +312,17 @@ const CONFIG = {
 
   // 8. Meme Archive Lightbox Modal
   const ARCHIVE = [
-    { src: "assets/img/meh-news.webp", title: "ARCHIVE 01 — Breaking News: Still Meh", file: "meh-news.webp" },
-    { src: "assets/img/meh-money.webp", title: "ARCHIVE 02 — Cash Stack Mascot", file: "meh-money.webp" },
-    { src: "assets/img/meme-buydip.webp", title: "ARCHIVE 03 — Buy The Dip", file: "meh-buydip.webp" },
-    { src: "assets/img/meme-hodl.webp", title: "ARCHIVE 04 — HODL Mentality", file: "meh-hodl.webp" },
-    { src: "assets/img/meme-sideways.webp", title: "ARCHIVE 05 — Up, Down, Sideways", file: "meh-sideways.webp" }
+    { src: "assets/img/meh-news.webp", title: "MEME 01 — Breaking News: Still Meh", file: "meh-news.webp" },
+    { src: "assets/img/meh-money.webp", title: "MEME 02 — Cash Stack Mascot", file: "meh-money.webp" },
+    { src: "assets/img/meme-buydip.webp", title: "MEME 03 — Buy The Dip", file: "meh-buydip.webp" },
+    { src: "assets/img/meme-hodl.webp", title: "MEME 04 — HODL Mentality", file: "meh-hodl.webp" },
+    { src: "assets/img/meme-sideways.webp", title: "MEME 05 — Up, Down, Sideways", file: "meh-sideways.webp" },
+    { src: "assets/img/meme-agent.webp", title: "MEME 06 — Agent Unbothered", file: "meh-meme-agent.webp" },
+    { src: "assets/img/meme-beach.webp", title: "MEME 07 — Beach Day, Whatever", file: "meh-meme-beach.webp" },
+    { src: "assets/img/meme-burn.webp", title: "MEME 08 — Bonfire Vibes", file: "meh-meme-burn.webp" },
+    { src: "assets/img/meme-casino.webp", title: "MEME 09 — Casino Night", file: "meh-meme-casino.webp" },
+    { src: "assets/img/meme-lowrider.webp", title: "MEME 10 — Lowrider Sunset", file: "meh-meme-lowrider.webp" },
+    { src: "assets/img/meme-moon.webp", title: "MEME 11 — Moon Walk Mascot", file: "meh-meme-moon.webp" }
   ];
   const lb = document.getElementById("lightbox");
   const lbImg = document.getElementById("lb-img");
@@ -431,4 +437,163 @@ const CONFIG = {
   } else {
     reveals.forEach(el => el.classList.add("in"));
   }
+  // 11. Inline Mute / Unmute Toggles (hero + cinema reels)
+  function syncSoundBtn(btn, video) {
+    const on = !video.muted;
+    btn.setAttribute("aria-pressed", String(on));
+    const base = (btn.getAttribute("aria-label") || "").replace(/^(Unmute|Mute)\s*/, "");
+    btn.setAttribute("aria-label", (on ? "Mute " : "Unmute ") + base);
+  }
+  document.querySelectorAll("[data-mute-toggle]").forEach(btn => {
+    const host = btn.closest(".poster-canvas, .reel");
+    const video = host ? host.querySelector("video") : null;
+    if (!video) return;
+    syncSoundBtn(btn, video);
+    btn.addEventListener("click", e => {
+      e.stopPropagation();
+      video.muted = !video.muted;
+      if (!video.muted && video.paused) video.play().catch(() => {});
+      syncSoundBtn(btn, video);
+    });
+  });
+
+  // Pause looping reels while off-screen (saves battery), resume when visible
+  if ("IntersectionObserver" in window) {
+    const vio = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const v = en.target;
+        if (en.isIntersecting) { if (v.paused) v.play().catch(() => {}); }
+        else if (!v.paused) v.pause();
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll(".hero-video, .reel video").forEach(v => vio.observe(v));
+  }
+
+  // 12. MEH CINEMA full-screen modal
+  const REELS = [
+    { src: "assets/video/meh-hero-money.mp4", poster: "assets/video/meh-hero-money-poster.webp", title: "The Cash Stack", file: "meh-cash-stack.mp4" },
+    { src: "assets/video/meh-buydip.mp4", poster: "assets/video/meh-buydip-poster.webp", title: "Buy The Dip", file: "meh-buy-the-dip.mp4" },
+    { src: "assets/video/meh-sunset-ride.mp4", poster: "assets/video/meh-sunset-ride-poster.webp", title: "Sunset Ride", file: "meh-sunset-ride.mp4" },
+    { src: "assets/video/meh-moon-eth.mp4", poster: "assets/video/meh-moon-eth-poster.webp", title: "Moon Walk", file: "meh-moon-walk.mp4" }
+  ];
+  const cm = document.getElementById("cinema-modal");
+  const cmVideo = document.getElementById("cm-video");
+  const cmTitle = document.getElementById("cm-title");
+  const cmDl = document.getElementById("cm-dl");
+  const cmMute = document.getElementById("cm-mute");
+  const cmStrip = document.getElementById("cm-strip");
+  let cmIdx = 0;
+  let cmOpener = null;
+
+  if (cmStrip) {
+    cmStrip.innerHTML = REELS.map((r, i) =>
+      '<button class="cm-thumb" type="button" data-cm-reel="' + i + '" aria-label="Play reel ' + (i + 1) + '">' +
+      '<img src="' + r.poster + '" alt="" loading="lazy">' +
+      '<span><span class="k">REEL 0' + (i + 1) + '</span><span class="v">' + r.title + '</span></span></button>'
+    ).join("");
+    cmStrip.querySelectorAll("[data-cm-reel]").forEach(b => {
+      b.addEventListener("click", () => loadReel(Number(b.getAttribute("data-cm-reel")), true));
+    });
+  }
+
+  function loadReel(idx, keepSound) {
+    if (!cmVideo) return;
+    cmIdx = (idx + REELS.length) % REELS.length;
+    const r = REELS[cmIdx];
+    const wasMuted = keepSound ? cmVideo.muted : false;
+    cmVideo.pause();
+    cmVideo.src = r.src;
+    cmVideo.poster = r.poster;
+    cmVideo.muted = wasMuted;
+    if (cmTitle) cmTitle.textContent = "REEL 0" + (cmIdx + 1) + " — " + r.title;
+    if (cmDl) { cmDl.href = r.src; cmDl.setAttribute("download", r.file); }
+    if (cmMute) syncSoundBtn(cmMute, cmVideo);
+    if (cmStrip) cmStrip.querySelectorAll(".cm-thumb").forEach((t, i) => t.classList.toggle("active", i === cmIdx));
+    const p = cmVideo.play();
+    if (p && p.catch) {
+      p.catch(() => {
+        // Autoplay with sound blocked: fall back to muted playback
+        cmVideo.muted = true;
+        if (cmMute) syncSoundBtn(cmMute, cmVideo);
+        cmVideo.play().catch(() => {});
+      });
+    }
+  }
+  function openCinema(idx, opener) {
+    if (!cm) return;
+    cmOpener = opener || null;
+    cm.hidden = false;
+    document.body.style.overflow = "hidden";
+    loadReel(idx, false);
+    const closeBtn = document.getElementById("cm-close");
+    if (closeBtn) closeBtn.focus({ preventScroll: true });
+  }
+  function closeCinema() {
+    if (!cm || cm.hidden) return;
+    if (cmVideo) cmVideo.pause();
+    cm.hidden = true;
+    document.body.style.overflow = "";
+    if (cmOpener && cmOpener.focus) cmOpener.focus({ preventScroll: true });
+  }
+  document.querySelectorAll("[data-open-reel]").forEach(el => {
+    el.addEventListener("click", e => {
+      e.stopPropagation();
+      openCinema(Number(el.getAttribute("data-open-reel")) || 0, el);
+    });
+  });
+  const cmClose = document.getElementById("cm-close");
+  const cmCloseBg = document.getElementById("cm-close-bg");
+  const cmPrev = document.getElementById("cm-prev");
+  const cmNext = document.getElementById("cm-next");
+  if (cmClose) cmClose.addEventListener("click", closeCinema);
+  if (cmCloseBg) cmCloseBg.addEventListener("click", closeCinema);
+  if (cmPrev) cmPrev.addEventListener("click", () => loadReel(cmIdx - 1, true));
+  if (cmNext) cmNext.addEventListener("click", () => loadReel(cmIdx + 1, true));
+  if (cmMute && cmVideo) {
+    cmMute.addEventListener("click", () => {
+      cmVideo.muted = !cmVideo.muted;
+      syncSoundBtn(cmMute, cmVideo);
+    });
+    cmVideo.addEventListener("volumechange", () => syncSoundBtn(cmMute, cmVideo));
+  }
+  document.addEventListener("keydown", e => {
+    if (!cm || cm.hidden) return;
+    if (e.key === "Escape") closeCinema();
+    else if (e.key === "ArrowLeft") loadReel(cmIdx - 1, true);
+    else if (e.key === "ArrowRight") loadReel(cmIdx + 1, true);
+  });
+
+  // 13. Media Vault hover preview for movie tiles
+  if (window.matchMedia("(hover: hover)").matches) {
+    document.querySelectorAll(".vault-movie .movie-media").forEach(media => {
+      const v = media.querySelector("video");
+      if (!v) return;
+      media.addEventListener("mouseenter", () => { v.play().catch(() => {}); });
+      media.addEventListener("mouseleave", () => { v.pause(); });
+    });
+  }
+
+  // 14. Media Vault filter tabs: All / Movies / Memes
+  const vaultItems = Array.from(document.querySelectorAll(".vault-item"));
+  const vaultStatus = document.getElementById("vault-status");
+  document.querySelectorAll(".f-tab").forEach(tab => {
+    tab.addEventListener("click", () => {
+      const f = tab.getAttribute("data-filter") || "all";
+      document.querySelectorAll(".f-tab").forEach(t => {
+        const active = t === tab;
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", String(active));
+      });
+      let shown = 0;
+      vaultItems.forEach(it => {
+        const show = f === "all" || it.getAttribute("data-kind") === f;
+        it.classList.toggle("is-hidden", !show);
+        if (show) shown++;
+      });
+      if (vaultStatus) {
+        const label = f === "all" ? "ASSETS" : (f === "movie" ? "MOVIES" : "MEMES");
+        vaultStatus.textContent = "SHOWING " + shown + " / " + vaultItems.length + " · " + label;
+      }
+    });
+  });
 })();

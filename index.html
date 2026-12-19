@@ -83,6 +83,18 @@
     <symbol id="ic-chevron-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
       <path d="m9 18 6-6-6-6"/>
     </symbol>
+    <symbol id="ic-vol-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/>
+    </symbol>
+    <symbol id="ic-vol-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/>
+    </symbol>
+    <symbol id="ic-play" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M7 4.8v14.4a1 1 0 0 0 1.53.85l11.2-7.2a1 1 0 0 0 0-1.7L8.53 3.95A1 1 0 0 0 7 4.8Z"/>
+    </symbol>
+    <symbol id="ic-film" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 4v16"/><path d="M17 4v16"/><path d="M3 9h4"/><path d="M3 15h4"/><path d="M17 9h4"/><path d="M17 15h4"/>
+    </symbol>
   </svg>
 
   <!-- Floating Frosted-Glass Pill Navbar -->
@@ -95,6 +107,8 @@
       </a>
 
       <div class="nav-links">
+        <a href="#cinema">Cinema</a>
+        <a href="#manifesto">Manifesto</a>
         <a href="#terminal">Terminal</a>
         <a href="#archive">Archive</a>
         <a href="#buy">How to Buy</a>
@@ -122,8 +136,10 @@
     </nav>
 
     <div class="mobile-drawer" id="mobile-menu" hidden>
+      <a href="#cinema">MEH Cinema</a>
+      <a href="#manifesto">Manifesto</a>
       <a href="#terminal">Apathy Terminal</a>
-      <a href="#archive">Meme Archive</a>
+      <a href="#archive">Media Archive</a>
       <a href="#buy">How to Buy</a>
       <a href="#token">Token Hub</a>
       <a href="#faq">FAQ</a>
@@ -202,9 +218,15 @@
               <span class="poster-status"><i class="status-dot"></i>MOOD: 0.0%</span>
             </div>
 
-            <div class="poster-canvas">
-              <span class="poster-bg-word" aria-hidden="true">MEH</span>
-              <img src="assets/img/meh-money.webp" alt="$MEH mascot sitting calmly on stacks of cash" width="529" height="689" fetchpriority="high">
+            <div class="poster-canvas is-video">
+              <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/video/meh-hero-money-poster.webp" aria-label="$MEH live reel: the mascot sitting calmly on stacks of cash">
+                <source src="assets/video/meh-hero-money.mp4" type="video/mp4">
+              </video>
+              <span class="live-badge"><i class="live-rec"></i>LIVE REEL · 01</span>
+              <button class="snd-btn hero-snd" type="button" data-mute-toggle aria-pressed="false" aria-label="Unmute hero reel">
+                <svg class="ic-muted"><use href="#ic-vol-off"/></svg>
+                <svg class="ic-sound"><use href="#ic-vol-on"/></svg>
+              </button>
             </div>
 
             <div class="poster-foot">
@@ -236,12 +258,192 @@
       </div>
     </div>
 
-    <!-- SECTION 01: THE APATHY TERMINAL (Jet-Black Interactive Bento) -->
+
+    <!-- SECTION 01: MEH CINEMA (Dark Obsidian Editorial Theater) -->
+    <section class="sec sec-dark cinema" id="cinema">
+      <div class="film-perf top" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <span class="eyebrow dark">01 / MEH CINEMA · 4 SHORT FILMS</span>
+            <h2 class="sec-title">MEH <span class="txt-yellow">CINEMA.</span></h2>
+          </div>
+          <p class="sec-sub">
+            Four five-second loops from the $MEH universe. Sitting on the stack, buying the dip,
+            cruising into the sunset, standing on the moon. Every scene ends the same way: meh.
+          </p>
+        </div>
+
+        <div class="cinema-grid reveal">
+          <!-- Featured reel -->
+          <article class="reel reel-feature" data-reel="0">
+            <div class="reel-screen" data-open-reel="0">
+              <video autoplay muted loop playsinline preload="metadata" poster="assets/video/meh-hero-money-poster.webp" aria-label="MEH Cinema reel 01: The Cash Stack">
+                <source src="assets/video/meh-hero-money.mp4" type="video/mp4">
+              </video>
+              <div class="reel-overlay">
+                <span class="reel-tag"><i class="live-rec"></i>FEATURE · REEL 01</span>
+                <span class="reel-time">00:05 · LOOP</span>
+              </div>
+              <span class="reel-play" aria-hidden="true"><svg><use href="#ic-expand"/></svg></span>
+            </div>
+            <div class="reel-bar">
+              <div class="reel-meta">
+                <span class="reel-num">SHORT FILM 01</span>
+                <h3>The Cash Stack</h3>
+                <p>Sitting on the money. Eyes half closed. Zero adrenaline detected.</p>
+              </div>
+              <div class="reel-actions">
+                <button class="snd-btn" type="button" data-mute-toggle aria-pressed="false" aria-label="Unmute reel 01">
+                  <svg class="ic-muted"><use href="#ic-vol-off"/></svg>
+                  <svg class="ic-sound"><use href="#ic-vol-on"/></svg>
+                </button>
+                <button class="reel-btn" type="button" data-open-reel="0" aria-label="Watch reel 01 full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="reel-btn" href="assets/video/meh-hero-money.mp4" download="meh-cash-stack.mp4" aria-label="Download reel 01 MP4"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <div class="reel-stack">
+            <article class="reel reel-card" data-reel="1">
+              <div class="reel-screen" data-open-reel="1">
+                <video autoplay muted loop playsinline preload="metadata" poster="assets/video/meh-buydip-poster.webp" aria-label="MEH Cinema reel 02: Buy The Dip">
+                  <source src="assets/video/meh-buydip.mp4" type="video/mp4">
+                </video>
+                <div class="reel-overlay">
+                  <span class="reel-tag">REEL 02</span>
+                  <span class="reel-time">00:05</span>
+                </div>
+              </div>
+              <div class="reel-bar">
+                <div class="reel-meta">
+                  <span class="reel-num">SHORT FILM 02</span>
+                  <h3>Buy The Dip</h3>
+                </div>
+                <div class="reel-actions">
+                  <button class="snd-btn" type="button" data-mute-toggle aria-pressed="false" aria-label="Unmute reel 02">
+                    <svg class="ic-muted"><use href="#ic-vol-off"/></svg>
+                    <svg class="ic-sound"><use href="#ic-vol-on"/></svg>
+                  </button>
+                  <button class="reel-btn" type="button" data-open-reel="1" aria-label="Watch reel 02 full screen"><svg><use href="#ic-expand"/></svg></button>
+                  <a class="reel-btn" href="assets/video/meh-buydip.mp4" download="meh-buy-the-dip.mp4" aria-label="Download reel 02 MP4"><svg><use href="#ic-download"/></svg></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="reel reel-card" data-reel="2">
+              <div class="reel-screen" data-open-reel="2">
+                <video autoplay muted loop playsinline preload="metadata" poster="assets/video/meh-sunset-ride-poster.webp" aria-label="MEH Cinema reel 03: Sunset Ride">
+                  <source src="assets/video/meh-sunset-ride.mp4" type="video/mp4">
+                </video>
+                <div class="reel-overlay">
+                  <span class="reel-tag">REEL 03</span>
+                  <span class="reel-time">00:05</span>
+                </div>
+              </div>
+              <div class="reel-bar">
+                <div class="reel-meta">
+                  <span class="reel-num">SHORT FILM 03</span>
+                  <h3>Sunset Ride</h3>
+                </div>
+                <div class="reel-actions">
+                  <button class="snd-btn" type="button" data-mute-toggle aria-pressed="false" aria-label="Unmute reel 03">
+                    <svg class="ic-muted"><use href="#ic-vol-off"/></svg>
+                    <svg class="ic-sound"><use href="#ic-vol-on"/></svg>
+                  </button>
+                  <button class="reel-btn" type="button" data-open-reel="2" aria-label="Watch reel 03 full screen"><svg><use href="#ic-expand"/></svg></button>
+                  <a class="reel-btn" href="assets/video/meh-sunset-ride.mp4" download="meh-sunset-ride.mp4" aria-label="Download reel 03 MP4"><svg><use href="#ic-download"/></svg></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="reel reel-card" data-reel="3">
+              <div class="reel-screen" data-open-reel="3">
+                <video autoplay muted loop playsinline preload="metadata" poster="assets/video/meh-moon-eth-poster.webp" aria-label="MEH Cinema reel 04: Moon Walk">
+                  <source src="assets/video/meh-moon-eth.mp4" type="video/mp4">
+                </video>
+                <div class="reel-overlay">
+                  <span class="reel-tag">REEL 04</span>
+                  <span class="reel-time">00:05</span>
+                </div>
+              </div>
+              <div class="reel-bar">
+                <div class="reel-meta">
+                  <span class="reel-num">SHORT FILM 04</span>
+                  <h3>Moon Walk</h3>
+                </div>
+                <div class="reel-actions">
+                  <button class="snd-btn" type="button" data-mute-toggle aria-pressed="false" aria-label="Unmute reel 04">
+                    <svg class="ic-muted"><use href="#ic-vol-off"/></svg>
+                    <svg class="ic-sound"><use href="#ic-vol-on"/></svg>
+                  </button>
+                  <button class="reel-btn" type="button" data-open-reel="3" aria-label="Watch reel 04 full screen"><svg><use href="#ic-expand"/></svg></button>
+                  <a class="reel-btn" href="assets/video/meh-moon-eth.mp4" download="meh-moon-walk.mp4" aria-label="Download reel 04 MP4"><svg><use href="#ic-download"/></svg></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="cinema-foot reveal">
+          <span class="cinema-foot-note"><svg><use href="#ic-film"/></svg> TAP ANY REEL FOR FULL-SCREEN CINEMA MODE WITH SOUND · USE ARROWS TO SWITCH REELS</span>
+          <a class="btn btn-ghost btn-sm" href="#archive"><span>Open Media Vault</span><svg><use href="#ic-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: THE MEH MANIFESTO (Warm Alabaster Editorial Strip) -->
+    <section class="sec sec-paper manifesto" id="manifesto">
+      <div class="wrap">
+        <div class="mani-head reveal">
+          <div class="mani-head-l">
+            <span class="eyebrow">02 / THE MEH MANIFESTO</span>
+            <h2 class="sec-title">MEMES <span class="hl-yellow">EVERY HOUR.</span></h2>
+          </div>
+          <p class="mani-quote">
+            &ldquo;Meh. Whatever. Ape it.&rdquo;
+            <span>The embodiment of apathy in the meme coin universe. $MEH doesn&rsquo;t care &mdash; and neither should you.</span>
+          </p>
+        </div>
+
+        <div class="mani-grid reveal">
+          <article class="mani-card">
+            <div class="mani-top"><span class="mani-num">01</span><span class="mani-k">PRINCIPLE</span></div>
+            <h3>Apathy<br>is Alpha</h3>
+            <p>Born in the trenches of countless meme coin wars, $MEH evolved into the meme itself: emotionless in the face of chaos.</p>
+            <div class="mani-art"><img src="assets/img/meh-money.webp" alt="$MEH sitting on stacks of cash" loading="lazy"></div>
+          </article>
+
+          <article class="mani-card dark">
+            <div class="mani-top"><span class="mani-num">02</span><span class="mani-k">CADENCE</span></div>
+            <h3>Memes<br>Every Hour</h3>
+            <p>Meme after meme. Narrative after narrative. The timeline never stops, so $MEH keeps shipping certified emotionless content.</p>
+            <div class="mani-art wide"><img src="assets/img/meh-news.webp" alt="$MEH reading the newspaper on the couch" loading="lazy"></div>
+          </article>
+
+          <article class="mani-card acid">
+            <div class="mani-top"><span class="mani-num">03</span><span class="mani-k">MINDSET</span></div>
+            <h3>Zero Emotion,<br>Pure Conviction</h3>
+            <p>The thrill of the trenches has been traded out of him, leaving the ultimate battle-hardened degen machine. No panic. No euphoria.</p>
+            <div class="mani-art"><img src="assets/img/meme-hodl.webp" alt="HODL mentality: I don't trade, I just HODL. Meh." loading="lazy"></div>
+          </article>
+
+          <article class="mani-card pink">
+            <div class="mani-top"><span class="mani-num">04</span><span class="mani-k">HORIZON</span></div>
+            <h3>Built for the<br>Super Cycle</h3>
+            <p>He&rsquo;s locked in for the meme super cycle. And he&rsquo;s ready to ape it. Up, down or sideways, the plan stays the same.</p>
+            <div class="mani-art"><img src="assets/img/meme-moon.webp" alt="$MEH astronaut on the moon" loading="lazy"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: THE APATHY TERMINAL (Jet-Black Interactive Bento) -->
     <section class="sec sec-dark" id="terminal">
       <div class="wrap">
         <div class="sec-head reveal">
           <div>
-            <span class="eyebrow dark">01 / INTERACTIVE SIMULATOR</span>
+            <span class="eyebrow dark">03 / INTERACTIVE SIMULATOR</span>
             <h2 class="sec-title">THE APATHY <span class="txt-yellow">TERMINAL.</span></h2>
           </div>
           <p class="sec-sub">
@@ -310,15 +512,22 @@
             </div>
           </div>
         </div>
+        <div class="term-index reveal" aria-label="Reaction index">
+          <div class="ti-cell"><img src="assets/img/meh-money.webp" alt=""><div><span class="k">+400% GOD CANDLE</span><span class="v">MEH.</span></div></div>
+          <div class="ti-cell"><img src="assets/img/meme-buydip.webp" alt=""><div><span class="k">-65% FLASH CRASH</span><span class="v">DISCOUNT.</span></div></div>
+          <div class="ti-cell"><img src="assets/img/meme-sideways.webp" alt=""><div><span class="k">14 DAYS SIDEWAYS</span><span class="v">STILL MEH.</span></div></div>
+          <div class="ti-cell"><img src="assets/img/meh-news.webp" alt=""><div><span class="k">CT MELTDOWN</span><span class="v">UNREAD.</span></div></div>
+          <div class="ti-cell"><img src="assets/img/meme-hodl.webp" alt=""><div><span class="k">NEW ATH</span><span class="v">COOL.</span></div></div>
+        </div>
       </div>
     </section>
 
-    <!-- SECTION 02: EDITORIAL ETHOS + BENTO MEME ARCHIVE (Warm Alabaster) -->
+    <!-- SECTION 04: EDITORIAL ETHOS + MEDIA & RAID ARCHIVE (Warm Alabaster) -->
     <section class="sec sec-paper" id="archive">
       <div class="wrap">
         <div class="ethos-grid reveal">
           <div class="ethos-left">
-            <span class="eyebrow">02 / THE ETHOS</span>
+            <span class="eyebrow">04 / THE ETHOS</span>
             <h2 class="sec-title">BUILT FOR THE ONES WHO <span class="hl-yellow">RAN OUT OF FEELINGS.</span></h2>
           </div>
           <div class="ethos-right">
@@ -346,90 +555,286 @@
 
         <div class="archive-head reveal">
           <div>
-            <span class="eyebrow">03 / RAID KIT &amp; MEME ARCHIVE</span>
+            <span class="eyebrow">05 / MEDIA &amp; RAID ARCHIVE</span>
             <h3 class="sub-title">CERTIFIED EMOTIONLESS CONTENT.</h3>
           </div>
-          <p class="archive-note">Click any piece to inspect full-screen or download cleanly for your timeline.</p>
+          <p class="archive-note">15 assets: 4 short movies and 11 clean memes. Click any piece to preview full-screen, or download it for the timeline.</p>
         </div>
 
-        <!-- Asymmetric 12-col Bento Grid -->
-        <div class="bento-archive reveal">
-          <article class="meme-card span-7" data-meme-idx="0">
+        <div class="vault-toolbar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter media vault">
+            <button class="f-tab active" type="button" role="tab" aria-selected="true" data-filter="all">All <span class="f-count">15</span></button>
+            <button class="f-tab" type="button" role="tab" aria-selected="false" data-filter="movie">Movies <span class="f-count">4</span></button>
+            <button class="f-tab" type="button" role="tab" aria-selected="false" data-filter="meme">Memes <span class="f-count">11</span></button>
+          </div>
+          <span class="vault-status" id="vault-status" aria-live="polite">SHOWING 15 / 15 ASSETS</span>
+        </div>
+
+        <!-- Responsive Bento / Masonry Media Vault -->
+        <div class="vault-grid reveal" id="vault-grid">
+          <article class="meme-card vault-item vault-movie" data-kind="movie" data-reel="0">
+            <div class="meme-media movie-media" data-open-reel="0">
+              <span class="kind-badge movie"><svg><use href="#ic-play"/></svg>MOVIE · 00:05</span>
+              <video muted loop playsinline preload="none" poster="assets/video/meh-hero-money-poster.webp" aria-label="MEH movie: The Cash Stack">
+                <source src="assets/video/meh-hero-money.mp4" type="video/mp4">
+              </video>
+              <span class="movie-play" aria-hidden="true"><svg><use href="#ic-play"/></svg></span>
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">VAULT 01 · SHORT FILM</span>
+                <h4>The Cash Stack</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-open-reel="0" aria-label="Play The Cash Stack in cinema mode"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/video/meh-hero-money.mp4" download="meh-cash-stack.mp4" aria-label="Download The Cash Stack MP4"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card vault-item shape-tall" data-kind="meme" data-meme-idx="0">
             <div class="meme-media">
+              <span class="kind-badge">MEME</span>
               <img src="assets/img/meh-news.webp" alt="$MEH reading newspaper on the couch" loading="lazy">
             </div>
             <div class="meme-bar">
               <div>
-                <span class="meme-num">ARCHIVE 01</span>
+                <span class="meme-num">VAULT 02</span>
                 <h4>Breaking News: Still Meh</h4>
               </div>
               <div class="meme-btns">
-                <button class="m-btn" type="button" data-zoom="0" aria-label="View full screen"><svg><use href="#ic-expand"/></svg></button>
-                <a class="m-btn" href="assets/img/meh-news.webp" download="meh-news.webp" aria-label="Download artwork"><svg><use href="#ic-download"/></svg></a>
+                <button class="m-btn" type="button" data-zoom="0" aria-label="View Breaking News: Still Meh full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meh-news.webp" download="meh-news.webp" aria-label="Download Breaking News: Still Meh"><svg><use href="#ic-download"/></svg></a>
               </div>
             </div>
           </article>
 
-          <article class="meme-card span-5 card-acid" data-meme-idx="1">
+          <article class="meme-card vault-item card-acid shape-portrait" data-kind="meme" data-meme-idx="1">
             <div class="meme-media contain">
+              <span class="kind-badge">MEME</span>
               <img src="assets/img/meh-money.webp" alt="$MEH sitting on stacks of cash" loading="lazy">
             </div>
             <div class="meme-bar">
               <div>
-                <span class="meme-num">ARCHIVE 02</span>
+                <span class="meme-num">VAULT 03</span>
                 <h4>Cash Stack Mascot</h4>
               </div>
               <div class="meme-btns">
-                <button class="m-btn" type="button" data-zoom="1" aria-label="View full screen"><svg><use href="#ic-expand"/></svg></button>
-                <a class="m-btn" href="assets/img/meh-money.webp" download="meh-money.webp" aria-label="Download artwork"><svg><use href="#ic-download"/></svg></a>
+                <button class="m-btn" type="button" data-zoom="1" aria-label="View Cash Stack Mascot full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meh-money.webp" download="meh-money.webp" aria-label="Download Cash Stack Mascot"><svg><use href="#ic-download"/></svg></a>
               </div>
             </div>
           </article>
 
-          <article class="meme-card span-4" data-meme-idx="2">
-            <div class="meme-media">
-              <img src="assets/img/meme-buydip.webp" alt="Buy the dip — Every dip is a discount. Meh." loading="lazy">
+          <article class="meme-card vault-item vault-movie" data-kind="movie" data-reel="1">
+            <div class="meme-media movie-media" data-open-reel="1">
+              <span class="kind-badge movie"><svg><use href="#ic-play"/></svg>MOVIE · 00:05</span>
+              <video muted loop playsinline preload="none" poster="assets/video/meh-buydip-poster.webp" aria-label="MEH movie: Buy The Dip">
+                <source src="assets/video/meh-buydip.mp4" type="video/mp4">
+              </video>
+              <span class="movie-play" aria-hidden="true"><svg><use href="#ic-play"/></svg></span>
             </div>
             <div class="meme-bar">
               <div>
-                <span class="meme-num">ARCHIVE 03</span>
+                <span class="meme-num">VAULT 04 · SHORT FILM</span>
                 <h4>Buy The Dip</h4>
               </div>
               <div class="meme-btns">
-                <button class="m-btn" type="button" data-zoom="2" aria-label="View full screen"><svg><use href="#ic-expand"/></svg></button>
-                <a class="m-btn" href="assets/img/meme-buydip.webp" download="meh-buydip.webp" aria-label="Download artwork"><svg><use href="#ic-download"/></svg></a>
+                <button class="m-btn" type="button" data-open-reel="1" aria-label="Play Buy The Dip in cinema mode"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/video/meh-buydip.mp4" download="meh-buy-the-dip.mp4" aria-label="Download Buy The Dip MP4"><svg><use href="#ic-download"/></svg></a>
               </div>
             </div>
           </article>
 
-          <article class="meme-card span-4" data-meme-idx="3">
+          <article class="meme-card vault-item" data-kind="meme" data-meme-idx="2">
             <div class="meme-media">
-              <img src="assets/img/meme-hodl.webp" alt="HODL mentality — I don't trade, I just HODL. Meh." loading="lazy">
+              <span class="kind-badge">MEME</span>
+              <img src="assets/img/meme-buydip.webp" alt="Buy the dip: every dip is a discount. Meh." loading="lazy">
             </div>
             <div class="meme-bar">
               <div>
-                <span class="meme-num">ARCHIVE 04</span>
-                <h4>HODL Mentality</h4>
+                <span class="meme-num">VAULT 05</span>
+                <h4>Buy The Dip</h4>
               </div>
               <div class="meme-btns">
-                <button class="m-btn" type="button" data-zoom="3" aria-label="View full screen"><svg><use href="#ic-expand"/></svg></button>
-                <a class="m-btn" href="assets/img/meme-hodl.webp" download="meh-hodl.webp" aria-label="Download artwork"><svg><use href="#ic-download"/></svg></a>
+                <button class="m-btn" type="button" data-zoom="2" aria-label="View Buy The Dip full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-buydip.webp" download="meh-meme-buydip.webp" aria-label="Download Buy The Dip"><svg><use href="#ic-download"/></svg></a>
               </div>
             </div>
           </article>
 
-          <article class="meme-card span-4" data-meme-idx="4">
+          <article class="meme-card vault-item" data-kind="meme" data-meme-idx="3">
             <div class="meme-media">
+              <span class="kind-badge">MEME</span>
+              <img src="assets/img/meme-hodl.webp" alt="HODL mentality: I don't trade, I just HODL. Meh." loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">VAULT 06</span>
+                <h4>HODL Mentality</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="3" aria-label="View HODL Mentality full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-hodl.webp" download="meh-meme-hodl.webp" aria-label="Download HODL Mentality"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card vault-item shape-wide" data-kind="meme" data-meme-idx="4">
+            <div class="meme-media">
+              <span class="kind-badge">MEME</span>
               <img src="assets/img/meme-sideways.webp" alt="Up, down, sideways... still meh." loading="lazy">
             </div>
             <div class="meme-bar">
               <div>
-                <span class="meme-num">ARCHIVE 05</span>
+                <span class="meme-num">VAULT 07</span>
                 <h4>Up, Down, Sideways</h4>
               </div>
               <div class="meme-btns">
-                <button class="m-btn" type="button" data-zoom="4" aria-label="View full screen"><svg><use href="#ic-expand"/></svg></button>
-                <a class="m-btn" href="assets/img/meme-sideways.webp" download="meh-sideways.webp" aria-label="Download artwork"><svg><use href="#ic-download"/></svg></a>
+                <button class="m-btn" type="button" data-zoom="4" aria-label="View Up, Down, Sideways full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-sideways.webp" download="meh-meme-sideways.webp" aria-label="Download Up, Down, Sideways"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card vault-item vault-movie" data-kind="movie" data-reel="2">
+            <div class="meme-media movie-media" data-open-reel="2">
+              <span class="kind-badge movie"><svg><use href="#ic-play"/></svg>MOVIE · 00:05</span>
+              <video muted loop playsinline preload="none" poster="assets/video/meh-sunset-ride-poster.webp" aria-label="MEH movie: Sunset Ride">
+                <source src="assets/video/meh-sunset-ride.mp4" type="video/mp4">
+              </video>
+              <span class="movie-play" aria-hidden="true"><svg><use href="#ic-play"/></svg></span>
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">VAULT 08 · SHORT FILM</span>
+                <h4>Sunset Ride</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-open-reel="2" aria-label="Play Sunset Ride in cinema mode"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/video/meh-sunset-ride.mp4" download="meh-sunset-ride.mp4" aria-label="Download Sunset Ride MP4"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card vault-item shape-square" data-kind="meme" data-meme-idx="5">
+            <div class="meme-media">
+              <span class="kind-badge">MEME</span>
+              <img src="assets/img/meme-agent.webp" alt="$MEH secret agent in a black suit" loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">VAULT 09</span>
+                <h4>Agent Unbothered</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="5" aria-label="View Agent Unbothered full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-agent.webp" download="meh-meme-agent.webp" aria-label="Download Agent Unbothered"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card vault-item shape-pano" data-kind="meme" data-meme-idx="6">
+            <div class="meme-media">
+              <span class="kind-badge">MEME</span>
+              <img src="assets/img/meme-beach.webp" alt="$MEH on the beach with a friend" loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">VAULT 10</span>
+                <h4>Beach Day, Whatever</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="6" aria-label="View Beach Day, Whatever full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-beach.webp" download="meh-meme-beach.webp" aria-label="Download Beach Day, Whatever"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card vault-item shape-square" data-kind="meme" data-meme-idx="7">
+            <div class="meme-media">
+              <span class="kind-badge">MEME</span>
+              <img src="assets/img/meme-burn.webp" alt="$MEH roasting by a bonfire of cash" loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">VAULT 11</span>
+                <h4>Bonfire Vibes</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="7" aria-label="View Bonfire Vibes full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-burn.webp" download="meh-meme-burn.webp" aria-label="Download Bonfire Vibes"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card vault-item vault-movie" data-kind="movie" data-reel="3">
+            <div class="meme-media movie-media" data-open-reel="3">
+              <span class="kind-badge movie"><svg><use href="#ic-play"/></svg>MOVIE · 00:05</span>
+              <video muted loop playsinline preload="none" poster="assets/video/meh-moon-eth-poster.webp" aria-label="MEH movie: Moon Walk">
+                <source src="assets/video/meh-moon-eth.mp4" type="video/mp4">
+              </video>
+              <span class="movie-play" aria-hidden="true"><svg><use href="#ic-play"/></svg></span>
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">VAULT 12 · SHORT FILM</span>
+                <h4>Moon Walk</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-open-reel="3" aria-label="Play Moon Walk in cinema mode"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/video/meh-moon-eth.mp4" download="meh-moon-walk.mp4" aria-label="Download Moon Walk MP4"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card vault-item shape-square" data-kind="meme" data-meme-idx="8">
+            <div class="meme-media">
+              <span class="kind-badge">MEME</span>
+              <img src="assets/img/meme-casino.webp" alt="$MEH and friends at the casino table" loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">VAULT 13</span>
+                <h4>Casino Night</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="8" aria-label="View Casino Night full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-casino.webp" download="meh-meme-casino.webp" aria-label="Download Casino Night"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card vault-item shape-square" data-kind="meme" data-meme-idx="9">
+            <div class="meme-media">
+              <span class="kind-badge">MEME</span>
+              <img src="assets/img/meme-lowrider.webp" alt="$MEH sitting on a purple lowrider at sunset" loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">VAULT 14</span>
+                <h4>Lowrider Sunset</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="9" aria-label="View Lowrider Sunset full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-lowrider.webp" download="meh-meme-lowrider.webp" aria-label="Download Lowrider Sunset"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card vault-item shape-square" data-kind="meme" data-meme-idx="10">
+            <div class="meme-media">
+              <span class="kind-badge">MEME</span>
+              <img src="assets/img/meme-moon.webp" alt="$MEH astronaut on the moon" loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">VAULT 15</span>
+                <h4>Moon Walk Mascot</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="10" aria-label="View Moon Walk Mascot full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-moon.webp" download="meh-meme-moon.webp" aria-label="Download Moon Walk Mascot"><svg><use href="#ic-download"/></svg></a>
               </div>
             </div>
           </article>
@@ -437,12 +842,12 @@
       </div>
     </section>
 
-    <!-- SECTION 04: HOW TO BUY & ETHEREUM LAUNCH HUB (Jet-Black Bento) -->
+    <!-- SECTION 06: HOW TO BUY & ETHEREUM LAUNCH HUB (Jet-Black Bento) -->
     <section class="sec sec-dark" id="buy">
       <div class="wrap">
         <div class="sec-head reveal">
           <div>
-            <span class="eyebrow dark">04 / ACQUISITION</span>
+            <span class="eyebrow dark">06 / ACQUISITION</span>
             <h2 class="sec-title">THREE STEPS. <span class="txt-pink">ZERO HYPE.</span></h2>
           </div>
           <p class="sec-sub">No staking portals, no points farms, no 47-page whitepaper. Just Ethereum mainnet and Uniswap.</p>
@@ -554,12 +959,12 @@
       </div>
     </section>
 
-    <!-- SECTION 05: FAQ + EDITORIAL CLOSING BANNER (Warm Alabaster) -->
+    <!-- SECTION 07: FAQ + EDITORIAL CLOSING BANNER (Warm Alabaster) -->
     <section class="sec sec-paper" id="faq">
       <div class="wrap">
         <div class="faq-layout reveal">
           <div class="faq-left">
-            <span class="eyebrow">05 / QUESTIONS</span>
+            <span class="eyebrow">07 / QUESTIONS</span>
             <h2 class="sec-title">FREQUENTLY <span class="hl-yellow">WHATEVER.</span></h2>
             <p class="faq-note">Short answers for people who don't read long threads.</p>
           </div>
@@ -630,6 +1035,8 @@
         <span class="footer-tag">MEMES EVERY HOUR · ETHEREUM</span>
       </div>
       <div class="footer-links">
+        <a href="#cinema">Cinema</a>
+        <a href="#manifesto">Manifesto</a>
         <a href="#terminal">Terminal</a>
         <a href="#archive">Archive</a>
         <a href="#buy">How to Buy</a>
@@ -639,6 +1046,36 @@
       <p class="disclaimer">$MEH is a meme coin with no intrinsic value or expectation of financial return. Nothing on this site is financial advice.</p>
     </div>
   </footer>
+
+  <!-- Full-Screen Cinema Modal Player -->
+  <div class="cinema-modal" id="cinema-modal" hidden role="dialog" aria-modal="true" aria-label="MEH Cinema player">
+    <div class="cm-backdrop" id="cm-close-bg"></div>
+    <div class="cm-shell">
+      <div class="cm-top">
+        <div class="cm-heading">
+          <span class="cm-kicker"><svg><use href="#ic-film"/></svg> MEH CINEMA</span>
+          <span class="cm-title" id="cm-title">REEL 01 — The Cash Stack</span>
+        </div>
+        <div class="cm-actions">
+          <button class="snd-btn cm-snd" id="cm-mute" type="button" aria-pressed="true" aria-label="Mute cinema player">
+            <svg class="ic-muted"><use href="#ic-vol-off"/></svg>
+            <svg class="ic-sound"><use href="#ic-vol-on"/></svg>
+          </button>
+          <a class="lb-btn" id="cm-dl" href="#" download>
+            <svg><use href="#ic-download"/></svg>
+            <span>Download MP4</span>
+          </a>
+          <button class="lb-icon" id="cm-close" type="button" aria-label="Close cinema player"><svg><use href="#ic-close"/></svg></button>
+        </div>
+      </div>
+      <div class="cm-stage">
+        <button class="cm-nav prev" id="cm-prev" type="button" aria-label="Previous reel"><svg><use href="#ic-chevron-l"/></svg></button>
+        <video id="cm-video" loop playsinline controls preload="metadata"></video>
+        <button class="cm-nav next" id="cm-next" type="button" aria-label="Next reel"><svg><use href="#ic-chevron-r"/></svg></button>
+      </div>
+      <div class="cm-strip" id="cm-strip" aria-label="Reel selector"></div>
+    </div>
+  </div>
 
   <!-- Full-Screen Lightbox Modal -->
   <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Artwork preview">
