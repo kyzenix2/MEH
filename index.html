@@ -1,304 +1,670 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>$MEH | Memes Every Hour. Apathy is Alpha. On Ethereum</title>
-<meta name="description" content="$MEH (Memes Every Hour) on Ethereum. The embodiment of apathy in the meme coin universe. Meh. Whatever. Ape it.">
-<meta name="theme-color" content="#0d0c12">
-<meta property="og:type" content="website">
-<meta property="og:title" content="$MEH | Memes Every Hour. Apathy is Alpha.">
-<meta property="og:description" content="The embodiment of apathy in the meme coin universe. On Ethereum.">
-<meta property="og:image" content="assets/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="$MEH | Memes Every Hour. Apathy is Alpha.">
-<meta name="twitter:description" content="The embodiment of apathy in the meme coin universe. On Ethereum.">
-<meta name="twitter:image" content="assets/og.png">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/favicon.png">
-<link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/spacegrotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$MEH — Memes Every Hour. Apathy is Alpha. | Ethereum</title>
+  <meta name="description" content="$MEH is the embodiment of apathy in the meme coin universe. Memes Every Hour. Apathy is Alpha. On Ethereum.">
+  <meta name="theme-color" content="#F5F3EC">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="$MEH — Memes Every Hour. Apathy is Alpha.">
+  <meta property="og:description" content="Battle-hardened, emotionless, locked in for the meme super cycle. $MEH on Ethereum.">
+  <meta property="og:image" content="assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="$MEH — Memes Every Hour. Apathy is Alpha.">
+  <meta name="twitter:description" content="Battle-hardened, emotionless, locked in for the meme super cycle. $MEH on Ethereum.">
+  <meta name="twitter:image" content="assets/og.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Inline SVG Sprite (zero emojis) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="ic-eth" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 1.8 5.6 12.2 12 16l6.4-3.8L12 1.8Zm0 15.8-6.4-3.7L12 22.2l6.4-8.3-6.4 3.7Z"/>
+    </symbol>
+    <symbol id="ic-x" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/>
+    </symbol>
+    <symbol id="ic-tg" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M21.93 3.63a1.3 1.3 0 0 0-1.35-.21L2.64 10.6c-.85.34-.82 1.54.05 1.84l4.48 1.52 1.72 5.34c.22.68 1.07.89 1.58.38l2.58-2.55 4.46 3.27c.64.47 1.55.12 1.72-.66l3.01-14.57a1.3 1.3 0 0 0-.31-1.54ZM9.74 14.3l8.09-7.18-6.37 8.3-.36 2.86-1.36-3.98Z"/>
+    </symbol>
+    <symbol id="ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
+    </symbol>
+    <symbol id="ic-upright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17 17 7"/><path d="M8 7h9v9"/>
+    </symbol>
+    <symbol id="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="9" y="9" width="13" height="13" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+    </symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 6 9 17l-5-5"/>
+    </symbol>
+    <symbol id="ic-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-7"/>
+    </symbol>
+    <symbol id="ic-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+    </symbol>
+    <symbol id="ic-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 7a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v2H16a3 3 0 0 0 0 6h4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/><path d="M16 12h5"/>
+    </symbol>
+    <symbol id="ic-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 7h11l-3-3"/><path d="M17 17H6l3 3"/>
+    </symbol>
+    <symbol id="ic-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/><path d="M12 7v10"/><path d="M9.5 9.5h3.5a1.5 1.5 0 0 1 0 3h-2a1.5 1.5 0 0 0 0 3h3.5"/>
+    </symbol>
+    <symbol id="ic-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/>
+    </symbol>
+    <symbol id="ic-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/>
+    </symbol>
+    <symbol id="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+    </symbol>
+    <symbol id="ic-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/>
+    </symbol>
+    <symbol id="ic-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <path d="M12 5v14"/><path d="M5 12h14"/>
+    </symbol>
+    <symbol id="ic-diamond" viewBox="0 0 16 16" fill="currentColor">
+      <path d="M8 1 15 8 8 15 1 8Z"/>
+    </symbol>
+    <symbol id="ic-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 12h4l2.5-6 4 12 2.5-6H21"/>
+    </symbol>
+    <symbol id="ic-chevron-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m15 18-6-6 6-6"/>
+    </symbol>
+    <symbol id="ic-chevron-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m9 18 6-6-6-6"/>
+    </symbol>
+  </svg>
 
-<svg class="sprite" aria-hidden="true" width="0" height="0" style="position:absolute">
-  <symbol id="i-eth" viewBox="0 0 24 24"><path d="M12 1.5 5.2 12 12 15.9 18.8 12 12 1.5Z" fill="currentColor" opacity=".75"/><path d="M12 1.5V15.9L18.8 12 12 1.5Z" fill="currentColor"/><path d="m5.2 13.3 6.8 9.2 6.8-9.2-6.8 3.9-6.8-3.9Z" fill="currentColor" opacity=".8"/><path d="M12 17.2v5.3l6.8-9.2-6.8 3.9Z" fill="currentColor"/></symbol>
-  <symbol id="i-x" viewBox="0 0 24 24"><path d="M17.7 3h3.3l-7.2 8.2L22.3 21h-6.6l-5.2-6.8L4.6 21H1.3l7.7-8.8L1.7 3h6.8l4.7 6.2L17.7 3Zm-1.2 16h1.8L7.6 4.9H5.7L16.5 19Z" fill="currentColor"/></symbol>
-  <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.6 4.3 18.4 19c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 9-8.1c.4-.3-.1-.5-.6-.2L6.2 12.8l-4.7-1.5c-1-.3-1-1 .2-1.5L20.2 2.9c.9-.3 1.6.2 1.4 1.4Z" fill="currentColor"/></symbol>
-  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 5.5v-1a2 2 0 0 0-2-2h-9a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-up" viewBox="0 0 24 24"><path d="m12 3 8 9h-4.5v9h-7v-9H4l8-9Z" fill="currentColor"/></symbol>
-  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10m5.3 10V4m5.4 16v-7M20 20V7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
-  <symbol id="i-scan" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
-  <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h13a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="12.5" r="1.2" fill="currentColor"/><path d="m6 6 9-3 1 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
-  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14m-4-4 4 4-4 4M20 16H6m4-4-4 4 4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-coin" viewBox="0 0 24 24"><ellipse cx="12" cy="6.5" rx="8" ry="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 6.5v11c0 1.9 3.6 3.5 8 3.5s8-1.6 8-3.5v-11M4 12c0 1.9 3.6 3.5 8 3.5s8-1.6 8-3.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-  <symbol id="i-shrug" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 10h2.5M14 10h2.5M8.5 15.5h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  <symbol id="i-flat" viewBox="0 0 24 24"><path d="M3 12h18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="8" cy="12" r="2" fill="currentColor"/><circle cx="16" cy="12" r="2" fill="currentColor"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
-  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
-  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 2.6 6.6L21.5 9l-5.3 4.4 1.8 6.9L12 16.6l-6 3.7 1.8-6.9L2.5 9l6.9-.4L12 2Z" fill="currentColor"/></symbol>
-</svg>
+  <!-- Floating Frosted-Glass Pill Navbar -->
+  <header class="nav-shell">
+    <nav class="nav-pill" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="$MEH Home">
+        <img src="assets/img/logo.webp" alt="$MEH mascot" width="36" height="36">
+        <span class="brand-word">$MEH</span>
+        <span class="brand-tag">ETH</span>
+      </a>
 
-<header class="nav" id="top">
-  <div class="wrap nav-in">
-    <a class="brand" href="#top" aria-label="MEH home">
-      <img src="assets/img/logo.webp" alt="MEH logo" width="44" height="44">
-      <span>$MEH</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#how">How to Buy</a>
-      <a href="#token">Token</a>
-      <a href="#faq">FAQ</a>
+      <div class="nav-links">
+        <a href="#terminal">Terminal</a>
+        <a href="#archive">Archive</a>
+        <a href="#buy">How to Buy</a>
+        <a href="#token">Token</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="nav-actions">
+        <div class="socials" data-socials-wrap hidden>
+          <a class="icon-pill" data-social="x" target="_blank" rel="noopener noreferrer" aria-label="X" hidden>
+            <svg><use href="#ic-x"/></svg>
+          </a>
+          <a class="icon-pill" data-social="tg" target="_blank" rel="noopener noreferrer" aria-label="Telegram" hidden>
+            <svg><use href="#ic-tg"/></svg>
+          </a>
+        </div>
+        <a class="btn btn-ink btn-sm" data-link="buy" href="#token">
+          <span>Buy $MEH</span>
+          <svg><use href="#ic-arrow"/></svg>
+        </a>
+        <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg><use href="#ic-menu"/></svg>
+        </button>
+      </div>
     </nav>
-    <div class="nav-right">
-      <div class="socials" data-socials-wrap hidden>
-        <a class="icon-btn" data-social="x" aria-label="X" hidden><svg><use href="#i-x"/></svg></a>
-        <a class="icon-btn" data-social="telegram" aria-label="Telegram" hidden><svg><use href="#i-tg"/></svg></a>
+
+    <div class="mobile-drawer" id="mobile-menu" hidden>
+      <a href="#terminal">Apathy Terminal</a>
+      <a href="#archive">Meme Archive</a>
+      <a href="#buy">How to Buy</a>
+      <a href="#token">Token Hub</a>
+      <a href="#faq">FAQ</a>
+      <div class="mobile-drawer-foot">
+        <a class="btn btn-ink btn-full" data-link="buy" href="#token">
+          <span>Buy $MEH on Uniswap</span>
+          <svg><use href="#ic-arrow"/></svg>
+        </a>
+        <div class="socials" data-socials-wrap hidden>
+          <a class="icon-pill" data-social="x" target="_blank" rel="noopener noreferrer" aria-label="X" hidden><svg><use href="#ic-x"/></svg></a>
+          <a class="icon-pill" data-social="tg" target="_blank" rel="noopener noreferrer" aria-label="Telegram" hidden><svg><use href="#ic-tg"/></svg></a>
+        </div>
       </div>
-      <a class="btn btn-y btn-sm" data-buy href="#token"><span>Buy $MEH</span><svg><use href="#i-arrow"/></svg></a>
-      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO: Warm Alabaster Editorial Canvas (100% Above-the-Fold) -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="hero-meta">
+            <span class="pill pill-accent">MEMES EVERY HOUR</span>
+            <span class="pill pill-outline">
+              <svg class="ic-eth"><use href="#ic-eth"/></svg>
+              ETHEREUM MAINNET
+            </span>
+            <span class="mono-note">VOL. 01 // ZERO FEELINGS</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="t-row">MEH<span class="dot-pink">.</span></span>
+            <span class="t-row">APATHY IS</span>
+            <span class="t-row"><span class="hl-yellow">THE ALPHA.</span></span>
+          </h1>
+
+          <p class="hero-lead">
+            <strong>$MEH</strong> is the embodiment of apathy in the meme coin universe.
+            Battle-hardened, emotionless, and locked in for the super cycle.
+            Charts pump, charts bleed — we barely blink.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-ink btn-lg" data-link="buy" href="#token">
+              <span>Buy $MEH</span>
+              <svg><use href="#ic-arrow"/></svg>
+            </a>
+            <a class="btn btn-paper btn-lg" data-link="chart" href="#token">
+              <svg><use href="#ic-chart"/></svg>
+              <span>Live Chart</span>
+            </a>
+            <div class="socials" data-socials-wrap hidden>
+              <a class="icon-pill lg" data-social="x" target="_blank" rel="noopener noreferrer" aria-label="X" hidden><svg><use href="#ic-x"/></svg></a>
+              <a class="icon-pill lg" data-social="tg" target="_blank" rel="noopener noreferrer" aria-label="Telegram" hidden><svg><use href="#ic-tg"/></svg></a>
+            </div>
+          </div>
+
+          <!-- Integrated Contract Address Bar -->
+          <div class="ca-bar" aria-label="Contract Address">
+            <div class="ca-bar-left">
+              <span class="ca-label">CA</span>
+              <code id="ca-val" class="ca-code placeholder">Contract Address Coming Soon</code>
+            </div>
+            <button class="ca-copy copy" type="button" aria-label="Copy contract address">
+              <svg class="ic-c"><use href="#ic-copy"/></svg>
+              <span>Copy</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: Framed Editorial Poster Card with subtle 3D tilt -->
+        <div class="hero-stage">
+          <div class="poster-card" id="hero-tilt">
+            <div class="poster-top">
+              <span class="poster-tag">FIG. 01 — UNBOTHERED</span>
+              <span class="poster-status"><i class="status-dot"></i>MOOD: 0.0%</span>
+            </div>
+
+            <div class="poster-canvas">
+              <span class="poster-bg-word" aria-hidden="true">MEH</span>
+              <img src="assets/img/meh-money.webp" alt="$MEH mascot sitting calmly on stacks of cash" width="529" height="689" fetchpriority="high">
+            </div>
+
+            <div class="poster-foot">
+              <div class="poster-chip">
+                <span class="k">STATUS</span>
+                <span class="v">STILL MEH</span>
+              </div>
+              <div class="poster-chip">
+                <span class="k">HEART RATE</span>
+                <span class="v">60 BPM</span>
+              </div>
+              <div class="poster-chip pink">
+                <span class="k">CHAIN</span>
+                <span class="v">ETH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC DUAL-DIRECTION MARQUEE -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-row dark">
+        <div class="marquee-track" id="marquee-a"></div>
+      </div>
+      <div class="marquee-row acid">
+        <div class="marquee-track rev" id="marquee-b"></div>
+      </div>
+    </div>
+
+    <!-- SECTION 01: THE APATHY TERMINAL (Jet-Black Interactive Bento) -->
+    <section class="sec sec-dark" id="terminal">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <span class="eyebrow dark">01 / INTERACTIVE SIMULATOR</span>
+            <h2 class="sec-title">THE APATHY <span class="txt-yellow">TERMINAL.</span></h2>
+          </div>
+          <p class="sec-sub">
+            Stress-test the $MEH neural state against any crypto market event.
+            Click a scenario below and watch the emotional response settle immediately back to zero.
+          </p>
+        </div>
+
+        <div class="term-grid reveal">
+          <!-- Left: Controls + HTML5 Canvas Oscilloscope + Verdict -->
+          <div class="term-panel">
+            <div class="term-bar">
+              <span class="term-id"><svg><use href="#ic-pulse"/></svg> NEURAL_MONITOR // V2.6</span>
+              <span class="term-live"><i class="live-dot"></i>FLATLINE LOCKED</span>
+            </div>
+
+            <div class="scenario-label">SELECT MARKET SCENARIO</div>
+            <div class="scenario-pills" role="tablist" aria-label="Market scenarios">
+              <button class="sc-btn active" type="button" role="tab" aria-selected="true" data-sc="godcandle">+400% God Candle</button>
+              <button class="sc-btn" type="button" role="tab" aria-selected="false" data-sc="crash">-65% Flash Crash</button>
+              <button class="sc-btn" type="button" role="tab" aria-selected="false" data-sc="sideways">14 Days Sideways</button>
+              <button class="sc-btn" type="button" role="tab" aria-selected="false" data-sc="meltdown">CT Meltdown</button>
+              <button class="sc-btn" type="button" role="tab" aria-selected="false" data-sc="ath">New ATH</button>
+            </div>
+
+            <div class="scope-box">
+              <div class="scope-head">
+                <span id="scope-event">INPUT: +400% GOD CANDLE</span>
+                <span id="scope-state" class="scope-badge">CALIBRATED</span>
+              </div>
+              <canvas id="apathy-canvas" width="640" height="170" aria-label="Apathy flatline waveform monitor"></canvas>
+            </div>
+
+            <div class="telemetry-row">
+              <div class="tele-cell">
+                <span class="tele-k">HEART RATE</span>
+                <span class="tele-v" id="tele-bpm">60 BPM</span>
+              </div>
+              <div class="tele-cell">
+                <span class="tele-k">EMOTION</span>
+                <span class="tele-v acid" id="tele-emo">0.0%</span>
+              </div>
+              <div class="tele-cell">
+                <span class="tele-k">VERDICT</span>
+                <span class="tele-v pink" id="tele-verdict">MEH.</span>
+              </div>
+            </div>
+
+            <blockquote class="verdict-quote" id="verdict-copy">
+              "Nice green bar. Still not opening the group chat."
+            </blockquote>
+          </div>
+
+          <!-- Right: Reactive Artwork Stage -->
+          <div class="term-art-card">
+            <div class="term-bar">
+              <span class="term-id" id="art-cam">FEED // CAM_01</span>
+              <span class="term-tag" id="art-badge">UNBOTHERED</span>
+            </div>
+            <div class="term-art-frame" id="term-art-frame">
+              <img id="term-art-img" src="assets/img/meh-money.webp" alt="$MEH reaction artwork">
+            </div>
+            <div class="term-art-foot">
+              <span class="art-cap" id="art-cap">Sitting on the stack. Zero adrenaline detected.</span>
+              <span class="art-mono">RESPONSE TIME: 0ms</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: EDITORIAL ETHOS + BENTO MEME ARCHIVE (Warm Alabaster) -->
+    <section class="sec sec-paper" id="archive">
+      <div class="wrap">
+        <div class="ethos-grid reveal">
+          <div class="ethos-left">
+            <span class="eyebrow">02 / THE ETHOS</span>
+            <h2 class="sec-title">BUILT FOR THE ONES WHO <span class="hl-yellow">RAN OUT OF FEELINGS.</span></h2>
+          </div>
+          <div class="ethos-right">
+            <p class="ethos-copy">
+              Every cycle promises a new revolution. Every timeline screams at 200 decibels.
+              <strong>$MEH</strong> is the antidote: raw internet culture, hourly memes, and the quiet
+              conviction of someone who has already seen every chart pattern twice.
+            </p>
+            <div class="trait-row">
+              <div class="trait-card">
+                <span class="trait-num">0.0%</span>
+                <span class="trait-lbl">PANIC INDEX</span>
+              </div>
+              <div class="trait-card">
+                <span class="trait-num">24/7</span>
+                <span class="trait-lbl">MEMES EVERY HOUR</span>
+              </div>
+              <div class="trait-card dark">
+                <span class="trait-num">ETH</span>
+                <span class="trait-lbl">MAINNET NATIVE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="archive-head reveal">
+          <div>
+            <span class="eyebrow">03 / RAID KIT &amp; MEME ARCHIVE</span>
+            <h3 class="sub-title">CERTIFIED EMOTIONLESS CONTENT.</h3>
+          </div>
+          <p class="archive-note">Click any piece to inspect full-screen or download cleanly for your timeline.</p>
+        </div>
+
+        <!-- Asymmetric 12-col Bento Grid -->
+        <div class="bento-archive reveal">
+          <article class="meme-card span-7" data-meme-idx="0">
+            <div class="meme-media">
+              <img src="assets/img/meh-news.webp" alt="$MEH reading newspaper on the couch" loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">ARCHIVE 01</span>
+                <h4>Breaking News: Still Meh</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="0" aria-label="View full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meh-news.webp" download="meh-news.webp" aria-label="Download artwork"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card span-5 card-acid" data-meme-idx="1">
+            <div class="meme-media contain">
+              <img src="assets/img/meh-money.webp" alt="$MEH sitting on stacks of cash" loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">ARCHIVE 02</span>
+                <h4>Cash Stack Mascot</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="1" aria-label="View full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meh-money.webp" download="meh-money.webp" aria-label="Download artwork"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card span-4" data-meme-idx="2">
+            <div class="meme-media">
+              <img src="assets/img/meme-buydip.webp" alt="Buy the dip — Every dip is a discount. Meh." loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">ARCHIVE 03</span>
+                <h4>Buy The Dip</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="2" aria-label="View full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-buydip.webp" download="meh-buydip.webp" aria-label="Download artwork"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card span-4" data-meme-idx="3">
+            <div class="meme-media">
+              <img src="assets/img/meme-hodl.webp" alt="HODL mentality — I don't trade, I just HODL. Meh." loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">ARCHIVE 04</span>
+                <h4>HODL Mentality</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="3" aria-label="View full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-hodl.webp" download="meh-hodl.webp" aria-label="Download artwork"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="meme-card span-4" data-meme-idx="4">
+            <div class="meme-media">
+              <img src="assets/img/meme-sideways.webp" alt="Up, down, sideways... still meh." loading="lazy">
+            </div>
+            <div class="meme-bar">
+              <div>
+                <span class="meme-num">ARCHIVE 05</span>
+                <h4>Up, Down, Sideways</h4>
+              </div>
+              <div class="meme-btns">
+                <button class="m-btn" type="button" data-zoom="4" aria-label="View full screen"><svg><use href="#ic-expand"/></svg></button>
+                <a class="m-btn" href="assets/img/meme-sideways.webp" download="meh-sideways.webp" aria-label="Download artwork"><svg><use href="#ic-download"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: HOW TO BUY & ETHEREUM LAUNCH HUB (Jet-Black Bento) -->
+    <section class="sec sec-dark" id="buy">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <span class="eyebrow dark">04 / ACQUISITION</span>
+            <h2 class="sec-title">THREE STEPS. <span class="txt-pink">ZERO HYPE.</span></h2>
+          </div>
+          <p class="sec-sub">No staking portals, no points farms, no 47-page whitepaper. Just Ethereum mainnet and Uniswap.</p>
+        </div>
+
+        <div class="steps-grid reveal">
+          <div class="step-card">
+            <div class="step-top">
+              <span class="step-ic"><svg><use href="#ic-wallet"/></svg></span>
+              <span class="step-num">01</span>
+            </div>
+            <h3>Get an ETH Wallet</h3>
+            <p>Install Rabby, MetaMask, or any Ethereum mainnet wallet and back up your seed phrase offline.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <span class="step-ic"><svg><use href="#ic-coin"/></svg></span>
+              <span class="step-num">02</span>
+            </div>
+            <h3>Fund with ETH</h3>
+            <p>Send ETH to your wallet on Ethereum mainnet from an exchange or bridge so you have enough for swap and gas.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <span class="step-ic"><svg><use href="#ic-swap"/></svg></span>
+              <span class="step-num">03</span>
+            </div>
+            <h3>Swap on Uniswap</h3>
+            <p>Open Uniswap, paste the verified $MEH Ethereum contract address, swap ETH for $MEH, and shrug.</p>
+          </div>
+        </div>
+
+        <!-- Token Hub Bento Pair -->
+        <div class="hub-grid reveal" id="token">
+          <div class="hub-main">
+            <div class="hub-head">
+              <span class="eyebrow dark">ETHEREUM LAUNCH HUB</span>
+              <span class="eth-pill"><svg><use href="#ic-eth"/></svg> ERC-20</span>
+            </div>
+
+            <h2 class="hub-title">$MEH ON <span class="txt-yellow">ETHEREUM</span></h2>
+
+            <div class="hub-ca-box">
+              <div class="hub-ca-meta">
+                <span class="hub-ca-lbl">CONTRACT ADDRESS</span>
+                <code class="hub-ca-code placeholder" data-ca-mirror>Contract Address Coming Soon</code>
+              </div>
+              <button class="btn btn-acid btn-sm copy" type="button">
+                <svg class="ic-c"><use href="#ic-copy"/></svg>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <div class="hub-actions">
+              <a class="btn btn-acid" data-link="buy" href="#token">
+                <span>Buy on Uniswap</span>
+                <svg><use href="#ic-upright"/></svg>
+              </a>
+              <a class="btn btn-ghost" data-link="chart" href="#token">
+                <svg><use href="#ic-chart"/></svg>
+                <span>Dexscreener</span>
+              </a>
+              <a class="btn btn-ghost" data-link="scan" href="#token">
+                <svg><use href="#ic-scan"/></svg>
+                <span>Etherscan</span>
+              </a>
+            </div>
+
+            <div class="hub-specs">
+              <div><span class="k">NAME</span><span class="v">Meh</span></div>
+              <div><span class="k">TICKER</span><span class="v">$MEH</span></div>
+              <div><span class="k">NETWORK</span><span class="v">Ethereum Mainnet</span></div>
+            </div>
+          </div>
+
+          <div class="hub-feed">
+            <div class="feed-top">
+              <span class="feed-status" id="feed-status"><i class="feed-dot" id="feed-dot"></i><span id="feed-label">LIVE ON LAUNCH</span></span>
+              <span class="feed-src">DEXSCREENER API</span>
+            </div>
+
+            <div class="feed-stats">
+              <div class="stat-tile">
+                <span class="stat-k">PRICE (USD)</span>
+                <span class="stat-v" data-stat="price">TBA</span>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-k">MARKET CAP</span>
+                <span class="stat-v" data-stat="mcap">TBA</span>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-k">LIQUIDITY</span>
+                <span class="stat-v" data-stat="liq">TBA</span>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-k">24H VOLUME</span>
+                <span class="stat-v" data-stat="vol">TBA</span>
+              </div>
+            </div>
+
+            <div class="feed-foot">
+              <span class="feed-k">24H CHANGE</span>
+              <span class="feed-chg" data-stat="chg">Awaiting Launch</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: FAQ + EDITORIAL CLOSING BANNER (Warm Alabaster) -->
+    <section class="sec sec-paper" id="faq">
+      <div class="wrap">
+        <div class="faq-layout reveal">
+          <div class="faq-left">
+            <span class="eyebrow">05 / QUESTIONS</span>
+            <h2 class="sec-title">FREQUENTLY <span class="hl-yellow">WHATEVER.</span></h2>
+            <p class="faq-note">Short answers for people who don't read long threads.</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>What is $MEH?</span>
+                <svg class="faq-ic"><use href="#ic-plus"/></svg>
+              </summary>
+              <p>$MEH ("Memes Every Hour") is an Ethereum meme coin built around pure deadpan apathy — for traders who have survived every narrative and refuse to panic.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Which blockchain is $MEH on?</span>
+                <svg class="faq-ic"><use href="#ic-plus"/></svg>
+              </summary>
+              <p>$MEH lives on Ethereum Mainnet and trades on Uniswap. Always verify the exact contract address posted in the Token Hub above before swapping.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Where do I get the official contract address?</span>
+                <svg class="faq-ic"><use href="#ic-plus"/></svg>
+              </summary>
+              <p>As soon as the Ethereum contract is live, it will appear directly in the Hero and Ethereum Launch Hub on this page with working Uniswap, Dexscreener, and Etherscan links.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Is there a complicated roadmap?</span>
+                <svg class="faq-ic"><use href="#ic-plus"/></svg>
+              </summary>
+              <p>Memes every hour. Keep shipping art. Stay unbothered. That's the whole plan.</p>
+            </details>
+          </div>
+        </div>
+
+        <!-- Closing Editorial Banner -->
+        <div class="cta-banner reveal">
+          <div class="cta-banner-in">
+            <span class="pill pill-acid">APATHY IS ALPHA</span>
+            <h2>READY TO FEEL NOTHING?</h2>
+            <p>Join the most unbothered community on Ethereum Mainnet.</p>
+            <div class="cta-banner-btns">
+              <a class="btn btn-acid btn-lg" data-link="buy" href="#token">
+                <span>Buy $MEH</span>
+                <svg><use href="#ic-arrow"/></svg>
+              </a>
+              <div class="socials" data-socials-wrap hidden>
+                <a class="icon-pill dark lg" data-social="x" target="_blank" rel="noopener noreferrer" aria-label="X" hidden><svg><use href="#ic-x"/></svg></a>
+                <a class="icon-pill dark lg" data-social="tg" target="_blank" rel="noopener noreferrer" aria-label="Telegram" hidden><svg><use href="#ic-tg"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <div class="footer-brand">
+        <img src="assets/img/logo.webp" alt="$MEH" width="32" height="32">
+        <span class="brand-word">$MEH</span>
+        <span class="footer-sep">/</span>
+        <span class="footer-tag">MEMES EVERY HOUR · ETHEREUM</span>
+      </div>
+      <div class="footer-links">
+        <a href="#terminal">Terminal</a>
+        <a href="#archive">Archive</a>
+        <a href="#buy">How to Buy</a>
+        <a href="#token">Token</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <p class="disclaimer">$MEH is a meme coin with no intrinsic value or expectation of financial return. Nothing on this site is financial advice.</p>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Artwork preview">
+    <div class="lb-backdrop" id="lb-close-bg"></div>
+    <div class="lb-shell">
+      <div class="lb-top">
+        <span class="lb-title" id="lb-title">Archive</span>
+        <div class="lb-actions">
+          <a class="lb-btn" id="lb-dl" href="#" download aria-label="Download image">
+            <svg><use href="#ic-download"/></svg>
+            <span>Download</span>
+          </a>
+          <button class="lb-icon" id="lb-prev" type="button" aria-label="Previous image"><svg><use href="#ic-chevron-l"/></svg></button>
+          <button class="lb-icon" id="lb-next" type="button" aria-label="Next image"><svg><use href="#ic-chevron-r"/></svg></button>
+          <button class="lb-icon" id="lb-close" type="button" aria-label="Close lightbox"><svg><use href="#ic-close"/></svg></button>
+        </div>
+      </div>
+      <div class="lb-stage">
+        <img id="lb-img" src="" alt="$MEH full preview">
+      </div>
     </div>
   </div>
-  <div class="mobile-menu" id="mobile-menu" hidden>
-    <a href="#about">About</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#how">How to Buy</a>
-    <a href="#token">Token</a>
-    <a href="#faq">FAQ</a>
-  </div>
-</header>
 
-<main>
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-bg" aria-hidden="true">
-      <span class="hero-word">MEH</span>
-      <span class="hero-glow g1"></span>
-      <span class="hero-glow g2"></span>
-    </div>
-    <div class="wrap hero-in">
-      <div class="hero-copy">
-        <div class="hero-badges">
-          <span class="pill pill-pink">Memes Every Hour</span>
-          <span class="pill pill-ghost"><svg><use href="#i-eth"/></svg> On Ethereum</span>
-        </div>
-        <h1 class="hero-title">
-          <span class="ht-1">Meh.</span>
-          <span class="ht-2">Whatever.</span>
-          <span class="ht-3">Ape it.</span>
-        </h1>
-        <p class="hero-sub">$MEH is the embodiment of apathy in the meme coin universe. Battle-hardened, emotionless, locked in for the meme super cycle. <b>$MEH doesn't care, and neither should you.</b></p>
-        <div class="hero-cta">
-          <a class="btn btn-y btn-lg" data-buy href="#token"><span>Buy $MEH</span><svg><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-ghost btn-lg" data-chart href="#token"><svg><use href="#i-chart"/></svg><span>Chart</span></a>
-          <div class="socials hero-socials" data-socials-wrap hidden>
-            <a class="icon-btn lg" data-social="x" aria-label="X" hidden><svg><use href="#i-x"/></svg></a>
-            <a class="icon-btn lg" data-social="telegram" aria-label="Telegram" hidden><svg><use href="#i-tg"/></svg></a>
-          </div>
-        </div>
-        <div class="ca-chip" id="ca-chip">
-          <span class="ca-label">CA</span>
-          <code id="ca-val">Contract Address Coming Soon</code>
-          <button class="copy" type="button" aria-label="Copy contract address"><svg class="c1"><use href="#i-copy"/></svg><svg class="c2"><use href="#i-check"/></svg><span>Copy</span></button>
-        </div>
-      </div>
-      <div class="hero-art">
-        <div class="art-card">
-          <span class="art-ring" aria-hidden="true"></span>
-          <img src="assets/img/meh-money.webp" alt="MEH mascot sitting on stacks of cash, unimpressed" width="1058" height="1378" fetchpriority="high">
-          <span class="sticker st-1">Apathy is Alpha</span>
-          <span class="sticker st-2"><svg><use href="#i-shrug"/></svg> Meh.</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <!-- Floating Copy Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>Contract address copied</div>
 
-  <!-- TICKER -->
-  <div class="ticker-wrap" aria-hidden="true">
-    <div class="ticker" id="ticker"></div>
-  </div>
-
-  <!-- ABOUT -->
-  <section class="section about" id="about">
-    <div class="wrap about-grid">
-      <div class="about-art reveal">
-        <div class="frame frame-tilt">
-          <img src="assets/img/meh-news.webp" alt="MEH reading the Degen News: breaking point, 2500 meme coins launched every hour" width="845" height="790" loading="lazy">
-        </div>
-        <div class="float-tag"><svg><use href="#i-clock"/></svg> 2500 meme coins launched every hour</div>
-      </div>
-      <div class="about-copy reveal">
-        <span class="kicker">Who is $MEH?</span>
-        <h2 class="h2">Apathy <span class="hl">is alpha.</span></h2>
-        <p>Born in the trenches of countless meme coin wars, $MEH has evolved into the meme itself: emotionless in the face of chaos. Meme after meme. Narrative after narrative. Rug after rug. The thrill of shitcoins has been pvp'd out of him, leaving the ultimate battle-hardened degen machine.</p>
-        <p>He's locked the f*ck in for the meme super cycle. And he's ready to ape it.</p>
-        <div class="tags">
-          <span>#MemesEveryHour</span><span>#MehToo</span><span>#ApeIt</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- MOOD -->
-  <section class="section mood">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="kicker">The MEH mood</span>
-        <h2 class="h2">Zero emotions. <span class="hl-p">Maximum conviction.</span></h2>
-      </div>
-      <div class="mood-grid">
-        <article class="mood-card reveal">
-          <div class="mood-ico y"><svg><use href="#i-flat"/></svg></div>
-          <h3>Emotionless</h3>
-          <p>Up, down, sideways. Still meh. Charts move, MEH doesn't.</p>
-        </article>
-        <article class="mood-card reveal">
-          <div class="mood-ico p"><svg><use href="#i-clock"/></svg></div>
-          <h3>Memes Every Hour</h3>
-          <p>Thousands of meme coins launch every hour. MEH just reads the paper and shrugs.</p>
-        </article>
-        <article class="mood-card reveal">
-          <div class="mood-ico y"><svg><use href="#i-shrug"/></svg></div>
-          <h3>Battle-Hardened</h3>
-          <p>Survived every narrative and every rug. What's left is pure, unbothered degen energy.</p>
-        </article>
-        <article class="mood-card reveal">
-          <div class="mood-ico p"><svg><use href="#i-eth"/></svg></div>
-          <h3>On Ethereum</h3>
-          <p>Slow, expensive, perfectly indifferent. $MEH lives on Ethereum mainnet.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- GALLERY -->
-  <section class="section gallery" id="gallery">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="kicker">The Gallery</span>
-        <h2 class="h2">Certified <span class="hl">emotionless</span> content.</h2>
-        <p class="sec-sub">Right-click, save, post. We don't care, that's the point.</p>
-      </div>
-      <div class="gal-grid">
-        <figure class="gal reveal"><img src="assets/img/meme-buydip.webp" alt="MEH eating chips: every dip is a discount. Meh." width="1312" height="1199" loading="lazy"></figure>
-        <figure class="gal reveal"><img src="assets/img/meme-hodl.webp" alt="MEH holding a HODL mug: I don't trade. I just HODL. Meh." width="1313" height="1198" loading="lazy"></figure>
-        <figure class="gal reveal"><img src="assets/img/meme-sideways.webp" alt="MEH on the couch: up, down, sideways... still meh." width="1382" height="1138" loading="lazy"></figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW TO BUY -->
-  <section class="section how" id="how">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="kicker">How to Buy</span>
-        <h2 class="h2">Four steps. <span class="hl-p">Zero emotions.</span></h2>
-      </div>
-      <ol class="steps">
-        <li class="step reveal"><span class="step-n">01</span><div class="step-ico"><svg><use href="#i-wallet"/></svg></div><h3>Get a wallet</h3><p>Install MetaMask or any Ethereum wallet and create a fresh wallet. Save your seed phrase. Don't be that guy.</p></li>
-        <li class="step reveal"><span class="step-n">02</span><div class="step-ico"><svg><use href="#i-coin"/></svg></div><h3>Fund with ETH</h3><p>Buy ETH on your favorite exchange and send it to your wallet. Gas isn't free, sadly.</p></li>
-        <li class="step reveal"><span class="step-n">03</span><div class="step-ico"><svg><use href="#i-swap"/></svg></div><h3>Swap on Uniswap</h3><p>Open Uniswap, paste the $MEH contract, connect your wallet, and swap ETH for $MEH.</p></li>
-        <li class="step reveal"><span class="step-n">04</span><div class="step-ico"><svg><use href="#i-shrug"/></svg></div><h3>Shrug. You're in.</h3><p>Congrats, you're now a $MEH holder. Don't celebrate. We don't do that here.</p></li>
-      </ol>
-      <div class="how-cta reveal">
-        <a class="btn btn-y btn-lg" data-buy href="#token"><span>Open Uniswap</span><svg><use href="#i-arrow"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- TOKEN -->
-  <section class="section token" id="token">
-    <div class="wrap">
-      <div class="token-card reveal">
-        <div class="token-left">
-          <span class="kicker">Token</span>
-          <h2 class="h2">$MEH <span class="hl">on Ethereum</span></h2>
-          <div class="ca-box">
-            <span class="ca-label">Contract Address</span>
-            <code data-ca-mirror>Contract Address Coming Soon</code>
-            <button class="copy" type="button" aria-label="Copy contract address"><svg class="c1"><use href="#i-copy"/></svg><svg class="c2"><use href="#i-check"/></svg><span>Copy</span></button>
-          </div>
-          <div class="token-btns">
-            <a class="btn btn-y" data-buy href="#"><span>Buy on Uniswap</span><svg><use href="#i-arrow"/></svg></a>
-            <a class="btn btn-ghost" data-chart href="#"><svg><use href="#i-chart"/></svg><span>Dexscreener</span></a>
-            <a class="btn btn-ghost" data-scan href="#"><svg><use href="#i-scan"/></svg><span>Etherscan</span></a>
-          </div>
-          <dl class="token-meta">
-            <div><dt>Name</dt><dd>Meh</dd></div>
-            <div><dt>Ticker</dt><dd>$MEH</dd></div>
-            <div><dt>Network</dt><dd><svg><use href="#i-eth"/></svg> Ethereum</dd></div>
-          </dl>
-        </div>
-        <div class="token-right">
-          <div class="stats-head"><span class="live-dot"></span><span id="stats-state">Live on Launch</span></div>
-          <div class="stats-grid">
-            <div class="stat"><span class="s-k">Price</span><span class="s-v" data-stat="price">TBA</span></div>
-            <div class="stat"><span class="s-k">Market Cap</span><span class="s-v" data-stat="mcap">TBA</span></div>
-            <div class="stat"><span class="s-k">24h Volume</span><span class="s-v" data-stat="vol">TBA</span></div>
-            <div class="stat"><span class="s-k">24h Change</span><span class="s-v" data-stat="chg">TBA</span></div>
-          </div>
-          <p class="stats-note">Live market data appears here after launch.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section faq" id="faq">
-    <div class="wrap faq-grid">
-      <div class="sec-head reveal">
-        <span class="kicker">FAQ</span>
-        <h2 class="h2">Questions? <span class="hl">Sure.</span></h2>
-        <p class="sec-sub">Answers, delivered with complete indifference.</p>
-      </div>
-      <div class="faq-list reveal">
-        <details class="qa"><summary>What is $MEH?<span class="qa-ico"><svg><use href="#i-plus"/></svg></span></summary><p>$MEH stands for Memes Every Hour. It's the embodiment of apathy in the meme coin universe: battle-hardened, emotionless, and locked in for the meme super cycle.</p></details>
-        <details class="qa"><summary>What blockchain is $MEH on?<span class="qa-ico"><svg><use href="#i-plus"/></svg></span></summary><p>$MEH lives on Ethereum mainnet. Slow, expensive, perfectly indifferent.</p></details>
-        <details class="qa"><summary>What is the contract address?<span class="qa-ico"><svg><use href="#i-plus"/></svg></span></summary><p>The official contract address is shown in the Token section above. Always verify it before you buy. Or don't. We're not your mom.</p></details>
-        <details class="qa"><summary>How do I buy $MEH?<span class="qa-ico"><svg><use href="#i-plus"/></svg></span></summary><p>Get an Ethereum wallet, fund it with ETH, then swap ETH for $MEH on Uniswap using the official contract address. Then shrug.</p></details>
-        <details class="qa"><summary>Is there any risk involved?<span class="qa-ico"><svg><use href="#i-plus"/></svg></span></summary><p>Yes. $MEH is a meme coin with no intrinsic value. Only use funds you can afford to lose, and do your own research. Or don't. Whatever.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <!-- JOIN -->
-  <section class="join">
-    <div class="wrap">
-      <div class="join-card reveal">
-        <img class="join-logo" src="assets/img/logo.webp" alt="" width="120" height="120" loading="lazy">
-        <h2 class="join-title">Meh. Whatever. <span>Ape it.</span></h2>
-        <p>$MEH. Memes Every Hour. Apathy every minute. Built different. Looks the same.</p>
-        <div class="join-btns">
-          <a class="btn btn-dark btn-lg" data-buy href="#token"><span>Buy $MEH</span><svg><use href="#i-arrow"/></svg></a>
-          <div class="socials" data-socials-wrap hidden>
-            <a class="icon-btn lg dark" data-social="x" aria-label="X" hidden><svg><use href="#i-x"/></svg></a>
-            <a class="icon-btn lg dark" data-social="telegram" aria-label="Telegram" hidden><svg><use href="#i-tg"/></svg></a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="footer">
-  <div class="wrap footer-in">
-    <a class="brand" href="#top"><img src="assets/img/logo.webp" alt="MEH logo" width="40" height="40"><span>$MEH</span></a>
-    <p class="disclaim">$MEH is a meme. It has no intrinsic value. Nothing here is financial advice. Do your own research. Or don't. We're not your mom.</p>
-    <div class="socials" data-socials-wrap hidden>
-      <a class="icon-btn" data-social="x" aria-label="X" hidden><svg><use href="#i-x"/></svg></a>
-      <a class="icon-btn" data-social="telegram" aria-label="Telegram" hidden><svg><use href="#i-tg"/></svg></a>
-    </div>
-  </div>
-  <div class="wrap footer-bottom"><span>&copy; 2026 $MEH. Whatever.</span><span>#MemesEveryHour</span></div>
-</footer>
-
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="main.js"></script>
+  <script src="main.js" defer></script>
 </body>
 </html>
