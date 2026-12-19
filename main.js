@@ -4,8 +4,8 @@
 //  Empty social links stay hidden automatically.
 // ============================================================
 const CONFIG = {
-  CONTRACT_ADDRESS: "",
-  X_URL: "",
+  CONTRACT_ADDRESS: "0x244c8f3638815f31dba7f5a2e34a00ccffed81b8",
+  X_URL: "https://x.com/Meh_coinX",
   TELEGRAM_URL: ""
 };
 
